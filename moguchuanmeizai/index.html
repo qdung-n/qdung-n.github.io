@@ -1,0 +1,940 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>蘑菇传媒在线_在线内容创作与传播_短视频直播运营</title>
+<meta name="description" content="蘑菇传媒在线专注内容创作与在线传播，提供短视频策划、品牌影像制作、直播运营与素材托管服务，服务文旅与消费品牌。">
+<meta name="keywords" content="蘑菇传媒在线,在线内容创作,短视频策划,直播运营,品牌影像制作">
+<meta name="author" content="蘑菇传媒在线">
+<meta property="og:title" content="蘑菇传媒在线_在线内容创作与传播_短视频直播运营">
+<meta property="og:description" content="蘑菇传媒在线提供短视频策划、品牌影像制作与直播运营的一站式内容服务。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231c5c4d'/%3E%3Ccircle cx='50' cy='38' r='26' fill='%23e4613c'/%3E%3Crect x='40' y='58' width='20' height='30' rx='8' fill='%23fff'/%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Organization",
+      "@id":"https://www.muguchuanmei.com/#org",
+      "name":"蘑菇传媒在线",
+      "url":"https://www.muguchuanmei.com/",
+      "description":"蘑菇传媒在线是聚焦内容创作与在线传播的数字传媒机构，提供短视频策划、品牌影像制作、直播运营与素材托管服务。",
+      "foundingDate":"2018",
+      "email":"bd@muguchuanmei.com",
+      "telephone":"400-820-0626",
+      "address":{"@type":"PostalAddress","addressLocality":"杭州市","addressRegion":"浙江省","addressCountry":"CN"}
+    },
+    {
+      "@type":"WebSite",
+      "@id":"https://www.muguchuanmei.com/#website",
+      "url":"https://www.muguchuanmei.com/",
+      "name":"蘑菇传媒在线",
+      "inLanguage":"zh-CN",
+      "publisher":{"@id":"https://www.muguchuanmei.com/#org"}
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --green-900:#0d332c;
+  --green-800:#14453c;
+  --green-700:#1c5c4d;
+  --green-600:#237a66;
+  --accent:#e4613c;
+  --accent-dark:#c9502d;
+  --accent-soft:#ffece5;
+  --ink:#16241f;
+  --muted:#5a6f69;
+  --line:#dfe8e5;
+  --bg:#f3f7f6;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 12px 34px rgba(15,45,38,.09);
+  --wrap:min(1120px,92vw);
+}
+*,*::before,*::after{box-sizing:border-box;}
+html{-webkit-text-size-adjust:100%;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  font-size:1rem;
+  line-height:1.75;
+  color:var(--ink);
+  background:var(--bg);
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--green-700);}
+h1,h2,h3{line-height:1.3;}
+[id]{scroll-margin-top:84px;}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;}
+.wrap{width:var(--wrap);margin-inline:auto;}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--green-800);color:#fff;padding:.6rem 1rem;z-index:99;border-radius:0 0 10px 0;}
+.skip-link:focus{left:0;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{position:relative;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;text-decoration:none;color:var(--green-800);font-weight:700;}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--green-600),var(--green-800));
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.logo-text{font-size:1.1rem;letter-spacing:.02em;}
+.primary-nav ul{list-style:none;display:flex;align-items:center;gap:.2rem;margin:0;padding:0;}
+.primary-nav a{
+  display:block;padding:.5rem .72rem;border-radius:999px;
+  color:var(--ink);text-decoration:none;font-size:.94rem;transition:background .2s,color .2s;
+}
+.primary-nav a:hover{background:var(--accent-soft);color:var(--green-700);}
+.primary-nav a:focus-visible{outline:2px solid var(--green-600);outline-offset:2px;}
+.primary-nav .nav-cta{background:var(--accent);color:#fff;font-weight:600;padding-inline:1rem;}
+.primary-nav .nav-cta:hover{background:var(--accent-dark);color:#fff;}
+.nav-toggle{
+  display:none;flex-direction:column;justify-content:center;gap:.3rem;
+  width:2.7rem;height:2.4rem;padding:.55rem;cursor:pointer;
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+}
+.nav-toggle .bar{display:block;height:2px;background:var(--green-800);border-radius:2px;transition:transform .25s,opacity .25s;}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+@media (max-width:920px){
+  .nav-toggle{display:flex;}
+  .primary-nav{
+    position:absolute;left:0;right:0;top:100%;
+    display:none;padding:.6rem .8rem 1rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    border-radius:0 0 var(--radius) var(--radius);
+    box-shadow:var(--shadow);
+  }
+  .primary-nav.open{display:block;}
+  .primary-nav ul{flex-direction:column;align-items:stretch;gap:.2rem;}
+  .primary-nav a{padding:.65rem .8rem;}
+  .primary-nav .nav-cta{text-align:center;margin-top:.4rem;}
+}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#eaf4f1;
+  background:linear-gradient(120deg,rgba(13,51,44,.95),rgba(31,111,92,.82)),url("https://picsum.photos/seed/mghero2026/1600/900") center/cover no-repeat;
+  padding:clamp(3.4rem,9vw,6.6rem) 0 clamp(2.4rem,6vw,4rem);
+}
+.hero-inner{max-width:62rem;}
+.eyebrow{margin:0 0 .8rem;font-size:.82rem;letter-spacing:.18em;color:#ffc7b6;font-weight:700;}
+.hero h1{
+  margin:0 0 1rem;font-size:clamp(1.85rem,4.8vw,3rem);
+  color:#fff;max-width:22em;
+}
+.hero-lead{margin:0;max-width:46em;color:#cfe4de;font-size:1.02rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin:1.8rem 0 0;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.5rem;border-radius:999px;border:1px solid transparent;
+  font-size:.95rem;font-weight:600;text-decoration:none;cursor:pointer;
+  transition:transform .2s ease,background .2s ease,color .2s ease;
+}
+.btn:hover{transform:translateY(-2px);}
+.btn-primary{background:var(--accent);color:#fff;}
+.btn-primary:hover{background:var(--accent-dark);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.38);}
+.btn-ghost:hover{background:rgba(255,255,255,.22);}
+.btn-ghost-light{background:transparent;color:#fff;border-color:rgba(255,255,255,.45);}
+.btn-ghost-light:hover{background:rgba(255,255,255,.14);}
+.btn:focus-visible{outline:2px solid #fff;outline-offset:3px;}
+.hero-stats{
+  list-style:none;margin:2.4rem 0 0;padding:1.3rem 0 0;
+  border-top:1px solid rgba(255,255,255,.22);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;
+}
+.hero-stats strong{display:block;font-size:clamp(1.5rem,3.2vw,2.1rem);color:#fff;line-height:1.2;}
+.hero-stats span{font-size:.84rem;color:#b8d6ce;}
+@media (max-width:640px){
+  .hero-stats{grid-template-columns:repeat(2,1fr);}
+}
+
+/* ---------- Sections ---------- */
+.section{padding:clamp(2.8rem,7vw,4.8rem) 0;}
+.section-alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.section-head{max-width:48em;margin-bottom:2rem;}
+.kicker{
+  display:inline-block;margin:0 0 .5rem;font-size:.78rem;
+  letter-spacing:.14em;color:var(--accent);font-weight:700;
+}
+.kicker-light{color:#ffc7b6;}
+h2{font-size:clamp(1.5rem,3.4vw,2.05rem);margin:0 0 .7rem;}
+.section-sub{margin:0;color:var(--muted);}
+
+/* About */
+.about-grid{display:grid;grid-template-columns:1.65fr 1fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:start;}
+.about-text p{margin:0 0 1rem;color:#2b3b36;}
+.about-text p:last-child{margin-bottom:0;}
+.fact-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);}
+.fact-card h3{margin:0 0 .9rem;font-size:1.02rem;}
+.fact-list{list-style:none;margin:0;padding:0;display:grid;gap:.75rem;}
+.fact-list li{display:flex;justify-content:space-between;gap:1rem;font-size:.9rem;color:#3d4f49;border-bottom:1px dashed var(--line);padding-bottom:.65rem;}
+.fact-list li:last-child{border-bottom:0;padding-bottom:0;}
+.fact-list b{color:var(--green-700);}
+.pillars{
+  list-style:none;margin:2.2rem 0 0;padding:0;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;
+}
+.pillars li{
+  background:var(--card);border:1px solid var(--line);border-left:4px solid var(--green-600);
+  border-radius:12px;padding:1.1rem 1.2rem;transition:transform .25s ease,box-shadow .25s ease;
+}
+.pillars li:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.pillars h3{margin:0 0 .35rem;font-size:1rem;}
+.pillars p{margin:0;font-size:.88rem;color:var(--muted);line-height:1.65;}
+@media (max-width:840px){
+  .about-grid{grid-template-columns:1fr;}
+}
+
+/* Services */
+.service-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(258px,1fr));gap:1.1rem;}
+.service-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.service-card:hover{transform:translateY(-5px);border-color:var(--green-600);box-shadow:var(--shadow);}
+.service-icon{
+  width:2.7rem;height:2.7rem;border-radius:13px;margin-bottom:.95rem;
+  background:var(--accent-soft);color:var(--accent-dark);
+  display:grid;place-items:center;font-weight:700;font-size:.95rem;
+}
+.service-card h3{margin:0 0 .55rem;font-size:1.05rem;}
+.service-card p{margin:0;font-size:.92rem;color:var(--muted);line-height:1.7;}
+
+/* Works */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.6rem;padding:0;list-style:none;}
+.filter-btn{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.9rem;color:#3d4f49;cursor:pointer;
+  transition:background .2s,border-color .2s,color .2s;
+}
+.filter-btn:hover{border-color:var(--green-600);color:var(--green-700);}
+.filter-btn:focus-visible{outline:2px solid var(--green-600);outline-offset:2px;}
+.filter-btn[aria-pressed="true"]{background:var(--green-700);border-color:var(--green-700);color:#fff;}
+.work-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(272px,1fr));gap:1.2rem;}
+.work-card{
+  display:flex;flex-direction:column;overflow:hidden;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.work-card[hidden]{display:none;}
+.work-card:hover{transform:translateY(-6px);box-shadow:var(--shadow);}
+.work-thumb{aspect-ratio:16/10;overflow:hidden;}
+.work-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .45s ease;}
+.work-card:hover .work-thumb img{transform:scale(1.06);}
+.work-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.work-meta{margin:0;font-size:.78rem;letter-spacing:.08em;color:var(--green-600);font-weight:600;}
+.work-body h3{margin:0;font-size:1.02rem;}
+.work-body p{margin:0;font-size:.9rem;color:var(--muted);line-height:1.68;}
+.work-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:auto;padding-top:.6rem;}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:var(--bg);border:1px solid var(--line);border-radius:999px;
+  padding:.34rem .8rem;font-size:.84rem;color:#3d4f49;cursor:pointer;
+  transition:background .2s,border-color .2s,color .2s;
+}
+.icon-btn:hover{border-color:var(--accent);color:var(--accent-dark);}
+.icon-btn:focus-visible{outline:2px solid var(--green-600);outline-offset:2px;}
+.icon-btn.is-liked{background:var(--accent);border-color:var(--accent);color:#fff;}
+.icon-btn.is-saved{background:var(--green-700);border-color:var(--green-700);color:#fff;}
+
+/* News */
+.news-toolbar{display:flex;flex-wrap:wrap;gap:.9rem;align-items:center;margin-bottom:1.5rem;}
+.search-field{
+  display:flex;align-items:center;gap:.5rem;flex:1 1 250px;max-width:390px;
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.45rem .95rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-field:focus-within{border-color:var(--green-600);box-shadow:0 0 0 3px rgba(35,122,102,.13);}
+.search-field input{border:0;outline:none;background:transparent;flex:1;font-size:.92rem;color:var(--ink);}
+.search-field .hint{font-size:.8rem;color:var(--muted);}
+.news-list{display:grid;gap:1rem;list-style:none;margin:0;padding:0;}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.3rem;display:grid;grid-template-columns:auto 1fr;gap:1.1rem;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.news-item[hidden]{display:none;}
+.news-item:hover{transform:translateY(-3px);border-color:var(--green-600);box-shadow:var(--shadow);}
+.news-date{font-size:.82rem;color:var(--green-600);font-weight:700;letter-spacing:.04em;padding-top:.25rem;}
+.news-item h3{margin:0 0 .4rem;font-size:1rem;}
+.news-item p{margin:0;font-size:.9rem;color:var(--muted);line-height:1.7;}
+.empty-state{margin:1.2rem 0 0;color:var(--muted);font-size:.92rem;background:#fff;border:1px dashed var(--line);border-radius:12px;padding:1rem 1.2rem;}
+@media (max-width:600px){
+  .news-item{grid-template-columns:1fr;gap:.5rem;}
+}
+
+/* Team */
+.team-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(232px,1fr));gap:1.1rem;}
+.team-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem;
+  transition:transform .25s ease,box-shadow .25s ease;
+}
+.team-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.team-card img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:12px;margin-bottom:.9rem;}
+.team-card h3{margin:0 0 .4rem;font-size:1rem;}
+.team-card p{margin:0;font-size:.88rem;color:var(--muted);line-height:1.68;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;}
+.faq-q{
+  width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  background:none;border:0;padding:1rem 1.2rem;cursor:pointer;text-align:left;
+  font-size:1rem;font-weight:600;font-family:inherit;color:var(--ink);
+  transition:color .2s;
+}
+.faq-q:hover{color:var(--green-700);}
+.faq-q:focus-visible{outline:2px solid var(--green-600);outline-offset:-2px;}
+.faq-q .chev{color:var(--green-600);font-size:.9rem;transition:transform .25s ease;flex:0 0 auto;}
+.faq-q[aria-expanded="true"] .chev{transform:rotate(180deg);}
+.faq-a{display:none;padding:0 1.2rem 1.15rem;color:var(--muted);font-size:.92rem;line-height:1.75;}
+.faq-a.open{display:block;}
+
+/* Contact */
+.contact-section{
+  background:linear-gradient(120deg,var(--green-900),var(--green-700));
+  color:#dceee9;
+}
+.contact-section h2{color:#fff;}
+.contact-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(1.4rem,3vw,2.6rem);align-items:start;}
+.contact-grid p{color:#c9e2db;}
+.contact-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.contact-list{list-style:none;margin:0;padding:0;display:grid;gap:.85rem;}
+.contact-list li{
+  display:flex;justify-content:space-between;gap:1rem;font-size:.92rem;
+  padding-bottom:.8rem;border-bottom:1px solid rgba(255,255,255,.18);
+}
+.contact-list li:last-child{border-bottom:0;}
+.contact-list span{color:#9ec9bf;}
+.contact-list b{color:#fff;font-weight:600;}
+@media (max-width:820px){
+  .contact-grid{grid-template-columns:1fr;}
+  .contact-list li{flex-direction:column;gap:.2rem;}
+}
+
+/* Footer */
+.site-footer{background:var(--green-900);color:#b8d6ce;padding:2.2rem 0 1.4rem;}
+.footer-inner{display:grid;grid-template-columns:1.4fr 1fr;gap:1.6rem;align-items:start;}
+.footer-logo{margin:0 0 .5rem;color:#fff;font-weight:700;font-size:1.05rem;}
+.footer-desc{margin:0;font-size:.88rem;line-height:1.7;max-width:34em;}
+.site-footer nav{display:flex;flex-wrap:wrap;gap:.4rem 1rem;}
+.site-footer nav a{color:#c9e2db;text-decoration:none;font-size:.88rem;}
+.site-footer nav a:hover{color:#fff;text-decoration:underline;}
+.copyright{
+  width:var(--wrap);margin:1.6rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.14);
+  font-size:.8rem;color:#8fb5ab;
+}
+@media (max-width:720px){
+  .footer-inner{grid-template-columns:1fr;}
+}
+
+/* Toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,14px);
+  background:rgba(13,51,44,.94);color:#fff;font-size:.88rem;
+  padding:.62rem 1.15rem;border-radius:999px;z-index:60;
+  opacity:0;visibility:hidden;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease,visibility .3s ease;
+  max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:55;
+  width:2.8rem;height:2.8rem;border:0;border-radius:50%;cursor:pointer;
+  background:var(--green-700);color:#fff;font-size:1.05rem;line-height:1;
+  display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .3s ease,transform .3s ease,background .2s ease,visibility .3s ease;
+  box-shadow:var(--shadow);
+}
+.back-top.show{opacity:1;visibility:visible;transform:none;}
+.back-top:hover{background:var(--green-600);}
+.back-top:focus-visible{outline:2px solid #fff;outline-offset:2px;}
+
+@media (prefers-reduced-motion:reduce){
+  *{transition-duration:.01ms !important;animation-duration:.01ms !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">
+      <span class="logo-mark" aria-hidden="true">蘑</span>
+      <span class="logo-text">蘑菇传媒在线</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <nav class="primary-nav" id="primaryNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">品牌介绍</a></li>
+        <li><a href="#services">服务矩阵</a></li>
+        <li><a href="#works">项目案例</a></li>
+        <li><a href="#news">平台动态</a></li>
+        <li><a href="#team">创作团队</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a class="nav-cta" href="#contact">合作咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">内容 · 影像 · 在线传播</p>
+      <h1 id="heroTitle">蘑菇传媒在线，让好内容被更多人看见</h1>
+      <p class="hero-lead">蘑菇传媒在线是一家以内容为核心的在线传媒机构，专注短视频策划、品牌影像制作与直播运营，为地方品牌、文旅项目与创作者工作室提供从创意到传播的一站式服务。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#works">查看项目案例</a>
+        <a class="btn btn-ghost" href="#contact">预约合作沟通</a>
+      </div>
+      <ul class="hero-stats">
+        <li><strong>8</strong><span>年内容运营积累</span></li>
+        <li><strong>120+</strong><span>年度交付内容项目</span></li>
+        <li><strong>46</strong><span>签约创作者与专才</span></li>
+        <li><strong>28</strong><span>拍摄执行覆盖城市</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">品牌介绍</p>
+        <h2 id="aboutTitle">关于蘑菇传媒在线</h2>
+        <p class="section-sub">一支把选题、拍摄、剪辑与分发串成完整链路的在线内容团队。</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p>蘑菇传媒在线成立于 2018 年，团队由内容策划、导演摄影、后期包装与投放运营人员组成，长期服务文旅、消费品牌、本地生活与产业园区客户。我们把内容生产拆成选题研究、脚本打磨、拍摄执行、剪辑包装、渠道分发与数据复盘六个环节，每个环节都有清晰的交付标准与验收节点。</p>
+          <p>在在线传播层面，蘑菇传媒在线搭建了覆盖短视频平台、直播间、图文社区与视频号的组合矩阵，能够根据项目定位调整投放节奏。我们坚持“先做内容资产，再做流量放大”，让每一次传播都能沉淀成可复用的素材库，而不是一次性消耗。</p>
+          <p>2026 年，平台上线自有内容中台，客户可以在线查看素材库、项目进度与数据报表，减少反复沟通的成本，也能把突发热点快速转化为可发布的成片。</p>
+        </div>
+        <aside class="fact-card" aria-label="平台关键数据">
+          <h3>平台关键数据</h3>
+          <ul class="fact-list">
+            <li><span>成立时间</span><b>2018 年</b></li>
+            <li><span>签约创作者</span><b>46 位</b></li>
+            <li><span>年度交付项目</span><b>120+</b></li>
+            <li><span>拍摄覆盖城市</span><b>28 个</b></li>
+            <li><span>合作内容平台</span><b>12 个</b></li>
+          </ul>
+        </aside>
+      </div>
+
+      <ul class="pillars">
+        <li>
+          <h3>选题中台</h3>
+          <p>按行业维护选题库，热点与长期选题并行推进，减少临时找题的时间成本。</p>
+        </li>
+        <li>
+          <h3>影像制作</h3>
+          <p>小团队高效率拍摄，导演、摄影、灯光与后期在同一项目群里同步推进。</p>
+        </li>
+        <li>
+          <h3>在线分发</h3>
+          <p>依据内容形态匹配渠道组合，短视频、图文与直播互相引流，形成持续曝光。</p>
+        </li>
+        <li>
+          <h3>数据复盘</h3>
+          <p>完播、互动与转化逐条拆解，复盘结论直接变成下一轮拍摄清单。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="services" aria-labelledby="servicesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">服务矩阵</p>
+        <h2 id="servicesTitle">蘑菇传媒在线提供哪些内容服务</h2>
+        <p class="section-sub">从策划到分发，六个模块可以单独合作，也可以组合成整包方案。</p>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">01</div>
+          <h3>短视频策划与批量生产</h3>
+          <p>从账号定位到系列脚本，按月交付成片与配套图文，适合新账号冷启动和品牌常态化更新。</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">02</div>
+          <h3>品牌影像与宣传片</h3>
+          <p>企业形象片、产品短片、招商路演视频，覆盖脚本、勘景、拍摄、后期与配乐全流程。</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">03</div>
+          <h3>直播运营与场景搭建</h3>
+          <p>直播间视觉设计、货品脚本、主播话术与场控配合，帮助直播团队把节奏稳定下来。</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">04</div>
+          <h3>文旅内容与城市传播</h3>
+          <p>为城市、景区与街区定制打卡路线内容与话题活动，把线下体验转成线上话题。</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">05</div>
+          <h3>内容中台与素材托管</h3>
+          <p>在线素材库、版权管理与版本归档，异地拍摄也能同步素材，团队协作不出乱子。</p>
+        </article>
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">06</div>
+          <h3>数据复盘与投放优化</h3>
+          <p>完播率、互动率与转化路径逐条拆解，输出可执行的下一轮内容清单与排期建议。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="works" aria-labelledby="worksTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">项目案例</p>
+        <h2 id="worksTitle">精选内容项目</h2>
+        <p class="section-sub">按内容类型筛选，看看蘑菇传媒在线最近交付了什么。</p>
+      </div>
+
+      <ul class="filters" role="group" aria-label="项目类型筛选">
+        <li><button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button></li>
+        <li><button class="filter-btn" type="button" data-filter="短视频" aria-pressed="false">短视频</button></li>
+        <li><button class="filter-btn" type="button" data-filter="直播" aria-pressed="false">直播</button></li>
+        <li><button class="filter-btn" type="button" data-filter="品牌影像" aria-pressed="false">品牌影像</button></li>
+        <li><button class="filter-btn" type="button" data-filter="文化纪录" aria-pressed="false">文化纪录</button></li>
+        <li><button class="filter-btn" type="button" data-filter="文旅" aria-pressed="false">文旅</button></li>
+      </ul>
+
+      <div class="work-grid">
+        <article class="work-card" data-tags="短视频 文旅">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mgwork1/800/500" alt="山间集市短视频系列拍摄现场，摊主在摊位前接受采访" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <p class="work-meta">2026 · 短视频</p>
+            <h3>山间集市·短视频系列</h3>
+            <p>为本地生活客户打造 24 条系列短视频，以摊主故事为主线，上线三个月累计播放量突破 860 万。</p>
+            <div class="work-actions">
+              <button class="icon-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="count">128</span></button>
+              <button class="icon-btn" type="button" data-save aria-pressed="false"><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="直播">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mgwork2/800/500" alt="茶山直播季的直播间现场，主播在暖色灯光下介绍新品" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <p class="work-meta">2026 · 直播</p>
+            <h3>茶山直播季</h3>
+            <p>12 场直播连麦，直播间视觉与话术统一升级，单场平均在线人数提升至 1.4 万，复购率同步走高。</p>
+            <div class="work-actions">
+              <button class="icon-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="count">96</span></button>
+              <button class="icon-btn" type="button" data-save aria-pressed="false"><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="品牌影像">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mgwork3/800/500" alt="城市更新品牌片拍摄现场，摄影师在园区建筑前架设机器" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <p class="work-meta">2026 · 品牌影像</p>
+            <h3>城市更新品牌片</h3>
+            <p>为产业园区拍摄形象片与三段衍生短片，用于招商路演与官网首屏，成片同步剪辑出竖版传播版本。</p>
+            <div class="work-actions">
+              <button class="icon-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="count">74</span></button>
+              <button class="icon-btn" type="button" data-save aria-pressed="false"><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="文化纪录 短视频">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mgwork4/800/500" alt="非遗手作纪录片的拍摄画面，手艺人正在竹编工作台上操作" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <p class="work-meta">2025 · 文化纪录</p>
+            <h3>非遗手作纪录</h3>
+            <p>6 集微纪录片，记录四位手艺人的日常工序，配套图文专栏同步连载，用于展陈与线上专题。</p>
+            <div class="work-actions">
+              <button class="icon-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="count">152</span></button>
+              <button class="icon-btn" type="button" data-save aria-pressed="false"><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="品牌影像 直播">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mgwork5/800/500" alt="新消费新品发布的棚拍现场，产品静物在柔光箱前摆台" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <p class="work-meta">2026 · 品牌影像</p>
+            <h3>新消费新品发布</h3>
+            <p>新品上市短片配合达人矩阵分发，发布当周话题页阅读量达 320 万，直播间承接流量完成转化。</p>
+            <div class="work-actions">
+              <button class="icon-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="count">88</span></button>
+              <button class="icon-btn" type="button" data-save aria-pressed="false"><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="work-card" data-tags="短视频 文旅">
+          <div class="work-thumb">
+            <img src="https://picsum.photos/seed/mgwork6/800/500" alt="景区夜游内容拍摄中的灯光步道，游客在打卡点排队拍照" loading="lazy" width="800" height="500">
+          </div>
+          <div class="work-body">
+            <p class="work-meta">2025 · 文旅</p>
+            <h3>景区夜游内容包</h3>
+            <p>围绕夜游动线设计 18 条打卡内容，配套打卡地图与话题挑战，帮助景区把线上热度带回线下。</p>
+            <div class="work-actions">
+              <button class="icon-btn" type="button" data-like aria-pressed="false"><span aria-hidden="true">♥</span> 点赞 <span class="count">63</span></button>
+              <button class="icon-btn" type="button" data-save aria-pressed="false"><span class="label">收藏</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">平台动态</p>
+        <h2 id="newsTitle">平台动态与行业观察</h2>
+        <p class="section-sub">输入关键词筛选，例如「直播」「短视频」「文旅」「中台」。</p>
+      </div>
+
+      <div class="news-toolbar">
+        <label class="search-field" for="newsSearch">
+          <span aria-hidden="true">🔍</span>
+          <input id="newsSearch" type="search" placeholder="搜索平台动态…" autocomplete="off">
+          <span class="hint" aria-hidden="true">实时过滤</span>
+        </label>
+      </div>
+
+      <ul class="news-list" id="newsList">
+        <li class="news-item">
+          <p class="news-date">2026-12-18</p>
+          <div>
+            <h3>蘑菇传媒在线内容中台上线素材协作模块</h3>
+            <p>支持异地拍摄素材在线同步与版本比对，剪辑团队可以直接在线标注修改意见，交付清单与版权文件同步归档。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <p class="news-date">2026-11-27</p>
+          <div>
+            <h3>短视频内容从“追热点”回到“讲清楚”</h3>
+            <p>我们复盘了近半年交付的 60 个项目，发现完播时长与叙事完整度明显正相关，选题会开始增加信息密度评估环节。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <p class="news-date">2026-10-09</p>
+          <div>
+            <h3>直播运营的下一阶段：场景与人设的协同</h3>
+            <p>直播间视觉只是入口，主播节奏与货品脚本的配合才是转化关键。团队把场控流程整理成可复用的排期模板。</p>
+          </div>
+        </li>
+        <li class="news-item">
+          <p class="news-date">2026-09-15</p>
+          <div>
+            <h3>文旅内容如何把线上流量带回线下</h3>
+            <p>打卡路线、话题挑战与线下物料联动，是不少景区正在尝试的组合方式，蘑菇传媒在线在三个项目中完成了完整闭环。</p>
+          </div>
+        </li>
+      </ul>
+      <p class="empty-state" id="newsEmpty" hidden>暂无匹配的动态内容，试试「短视频」「直播」或「文旅」。</p>
+    </div>
+  </section>
+
+  <section class="section" id="team" aria-labelledby="teamTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">核心团队</p>
+        <h2 id="teamTitle">核心团队与创作者生态</h2>
+        <p class="section-sub">固定核心团队加签约创作者，让项目排期和创作质量都能被管理。</p>
+      </div>
+
+      <ul class="team-grid">
+        <li class="team-card">
+          <img src="https://picsum.photos/seed/mgteam1/300/300" alt="内容总监林知远在案头审阅脚本的工作照" loading="lazy" width="300" height="300">
+          <h3>林知远 · 内容总监</h3>
+          <p>十年媒体从业经验，负责蘑菇传媒在线的选题体系与脚本终审，擅长把复杂信息拆成看得懂的段落。</p>
+        </li>
+        <li class="team-card">
+          <img src="https://picsum.photos/seed/mgteam2/300/300" alt="影像导演苏禾在户外拍摄现场调整机位的照片" loading="lazy" width="300" height="300">
+          <h3>苏禾 · 影像导演</h3>
+          <p>商业短片与纪录片双线创作，习惯用小团队完成高效率拍摄，对光线与现场调度要求严格。</p>
+        </li>
+        <li class="team-card">
+          <img src="https://picsum.photos/seed/mgteam3/300/300" alt="直播运营负责人陈屿在直播间检查货品脚本的照片" loading="lazy" width="300" height="300">
+          <h3>陈屿 · 直播运营负责人</h3>
+          <p>服务过 40 余个直播间，专注节奏把控与货品脚本，擅长把视觉设计与话术流程合在一起。</p>
+        </li>
+        <li class="team-card">
+          <img src="https://picsum.photos/seed/mgteam4/300/300" alt="数据与投放专员郑棉在屏幕前整理复盘报表的照片" loading="lazy" width="300" height="300">
+          <h3>郑棉 · 数据与投放</h3>
+          <p>负责数据复盘与渠道投放，把完播率、互动率和转化路径翻译成下一次的拍摄清单。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="kicker">常见问题</p>
+        <h2 id="faqTitle">关于蘑菇传媒在线的常见问题</h2>
+        <p class="section-sub">点击问题查看答案，更多细节可以在合作沟通中确认。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA1">
+            <span>蘑菇传媒在线的服务覆盖哪些城市？</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a" id="faqA1">以线上协作为主，拍摄执行覆盖 28 个城市。异地项目会提前 7 天启动勘景与素材接口对接，确保拍摄与后期不掉队。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA2">
+            <span>一个短视频项目通常需要多久？</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a" id="faqA2">单条成片一般 5 至 7 个工作日，系列项目按批次排期，通常每月交付 8 至 24 条，具体取决于拍摄强度与审片轮次。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA3">
+            <span>是否提供在线素材托管？</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a" id="faqA3">提供。内容中台支持在线查看素材库、版本记录与交付清单，版权文件同步归档，客户团队与创作者可以按权限协作。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA4">
+            <span>合作流程是怎样的？</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a" id="faqA4">需求沟通 → 内容方案与报价 → 排期确认 → 拍摄与后期 → 分发与复盘。全程有固定对接人，每个阶段都有明确的确认节点。</div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false" aria-controls="faqA5">
+            <span>直播项目怎么计费？</span>
+            <span class="chev" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a" id="faqA5">按场次与技术配置组合报价，含场景搭建、脚本与场控；长期项目可以按月度或季度结算，并附带每场复盘简报。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section contact-section" id="contact" aria-labelledby="contactTitle">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="kicker kicker-light">合作咨询</p>
+        <h2 id="contactTitle">与蘑菇传媒在线开启下一次内容合作</h2>
+        <p>告诉我们项目类型、上线时间与预算范围，我们会在两个工作日内给出内容方案与排期建议，也可先索取过往项目的完整复盘文档。</p>
+        <div class="contact-actions">
+          <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+          <a class="btn btn-ghost-light" href="#works">回看项目案例</a>
+        </div>
+      </div>
+      <ul class="contact-list">
+        <li><span>商务邮箱</span><b>bd@muguchuanmei.com</b></li>
+        <li><span>合作热线</span><b>400-820-0626</b></li>
+        <li><span>办公地址</span><b>杭州市滨江区江南大道 480 号</b></li>
+        <li><span>在线时间</span><b>周一至周六 9:00–19:00</b></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <p class="footer-logo">蘑菇传媒在线</p>
+      <p class="footer-desc">蘑菇传媒在线是聚焦内容创作与在线传播的数字传媒机构，提供短视频策划、品牌影像制作与直播运营一站式交付。</p>
+    </div>
+    <nav aria-label="页脚导航">
+      <a href="#about">品牌介绍</a>
+      <a href="#services">服务矩阵</a>
+      <a href="#works">项目案例</a>
+      <a href="#news">平台动态</a>
+      <a href="#team">创作团队</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">合作咨询</a>
+    </nav>
+  </div>
+  <p class="copyright">© 2026 蘑菇传媒在线 版权所有 · 内容合作与转载请联系 bd@muguchuanmei.com</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function () {
+  document.addEventListener('DOMContentLoaded', function () {
+    var toastEl = document.getElementById('toast');
+    var toastTimer = null;
+    function toast(msg) {
+      toastEl.textContent = msg;
+      toastEl.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(function () { toastEl.classList.remove('show'); }, 2300);
+    }
+
+    /* 移动端导航折叠 */
+    var navToggle = document.getElementById('navToggle');
+    var primaryNav = document.getElementById('primaryNav');
+    navToggle.addEventListener('click', function () {
+      var open = primaryNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    primaryNav.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        primaryNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    /* 项目案例标签筛选 */
+    var filterBtns = document.querySelectorAll('.filter-btn');
+    var workCards = document.querySelectorAll('.work-card');
+    filterBtns.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        filterBtns.forEach(function (b) { b.setAttribute('aria-pressed', 'false'); });
+        btn.setAttribute('aria-pressed', 'true');
+        var filter = btn.getAttribute('data-filter');
+        workCards.forEach(function (card) {
+          var tags = (card.getAttribute('data-tags') || '').split(' ');
+          card.hidden = !(filter === 'all' || tags.indexOf(filter) !== -1);
+        });
+      });
+    });
+
+    /* 点赞数字变化 */
+    document.querySelectorAll('[data-like]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var countEl = btn.querySelector('.count');
+        var n = parseInt(countEl.textContent, 10) || 0;
+        var liked = btn.classList.toggle('is-liked');
+        countEl.textContent = liked ? n + 1 : n - 1;
+        btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+        if (liked) { toast('已为这个项目点赞'); }
+      });
+    });
+
+    /* 收藏状态切换 */
+    document.querySelectorAll('[data-save]').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var saved = btn.classList.toggle('is-saved');
+        var label = btn.querySelector('.label');
+        if (label) { label.textContent = saved ? '已收藏' : '收藏'; }
+        btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+        toast(saved ? '已收藏到我的项目清单' : '已取消收藏');
+      });
+    });
+
+    /* 平台动态搜索过滤 */
+    var searchInput = document.getElementById('newsSearch');
+    var newsItems = document.querySelectorAll('.news-item');
+    var newsEmpty = document.getElementById('newsEmpty');
+    searchInput.addEventListener('input', function () {
+      var q = searchInput.value.trim().toLowerCase();
+      var visible = 0;
+      newsItems.forEach(function (item) {
+        var text = item.textContent.toLowerCase();
+        var show = q === '' || text.indexOf(q) !== -1;
+        item.hidden = !show;
+        if (show) { visible++; }
+      });
+      newsEmpty.hidden = visible !== 0;
+    });
+
+    /* FAQ 展开折叠 */
+    document.querySelectorAll('.faq-q').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        var expanded = btn.getAttribute('aria-expanded') === 'true';
+        var panel = document.getElementById(btn.getAttribute('aria-controls'));
+        btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+        if (panel) { panel.classList.toggle('open', !expanded); }
+      });
+    });
+
+    /* 复制链接 Toast */
+    var copyBtn = document.getElementById('copyLink');
+    copyBtn.addEventListener('click', function () {
+      var url = location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          toast('链接已复制，可粘贴分享给同事');
+        }).catch(function () {
+          fallbackCopy(url);
+        });
+      } else {
+        fallbackCopy(url);
+      }
+    });
+    function fallbackCopy(text) {
+      try {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        document.body.removeChild(ta);
+        toast('链接已复制，可粘贴分享给同事');
+      } catch (e) {
+        toast('复制失败，请手动复制地址栏链接');
+      }
+    }
+
+    /* 回到顶部 */
+    var backTop = document.getElementById('backTop');
+    window.addEventListener('scroll', function () {
+      if (window.scrollY > 420) {
+        backTop.classList.add('show');
+      } else {
+        backTop.classList.remove('show');
+      }
+    }, { passive: true });
+    backTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  });
+})();
+</script>
+</body>
+</html>
